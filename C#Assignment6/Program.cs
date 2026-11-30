@@ -12,6 +12,7 @@ namespace C_Assignment6
             //  Book book1 = new Book();
             //Console.WriteLine(book1.password); //error because password is private and hard to access from out class 
             #endregion
+            
 
             #region Q.2
             //Book book1 = new Book();
